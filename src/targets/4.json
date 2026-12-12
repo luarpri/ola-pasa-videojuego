@@ -1,0 +1,134 @@
+{
+  "isStage": false,
+  "name": "Objeto1",
+  "variables": {},
+  "lists": {},
+  "tables": {},
+  "broadcasts": {},
+  "blocks": {
+    "bH": {
+      "opcode": "event_whenflagclicked",
+      "next": "bI",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 32,
+      "y": -113
+    },
+    "bJ": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "bK",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "como jugar",
+          "0GsoG$0jyIUA.=%G~nwI"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 412,
+      "y": 31
+    },
+    "bK": {
+      "opcode": "looks_show",
+      "next": null,
+      "parent": "bJ",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bI": {
+      "opcode": "looks_hide",
+      "next": null,
+      "parent": "bH",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bL": {
+      "opcode": "event_whenthisspriteclicked",
+      "next": "bM",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 655,
+      "y": 246
+    },
+    "bM": {
+      "opcode": "event_broadcast",
+      "next": null,
+      "parent": "bL",
+      "inputs": {
+        "BROADCAST_INPUT": [
+          1,
+          [
+            11,
+            "inicio",
+            "#L4KDZJFA@bfzFe9FPFL"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bN": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "bO",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "inicio",
+          "#L4KDZJFA@bfzFe9FPFL"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 295,
+      "y": 261
+    },
+    "bO": {
+      "opcode": "looks_hide",
+      "next": null,
+      "parent": "bN",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    }
+  },
+  "comments": {},
+  "groups": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "disfraz1",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "0fabf10474c5e9fd0615cc599af42a19",
+      "md5ext": "0fabf10474c5e9fd0615cc599af42a19.svg",
+      "rotationCenterX": 47.916666666666856,
+      "rotationCenterY": 46.32499949137372
+    }
+  ],
+  "sounds": [],
+  "assets": [],
+  "volume": 100,
+  "layerOrder": 4,
+  "visible": false,
+  "x": -424,
+  "y": 214,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

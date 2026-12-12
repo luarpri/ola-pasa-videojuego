@@ -1,0 +1,498 @@
+{
+  "isStage": false,
+  "name": "Normal Fire",
+  "variables": {},
+  "lists": {},
+  "tables": {},
+  "broadcasts": {},
+  "blocks": {
+    "cN": {
+      "opcode": "event_whenflagclicked",
+      "next": "aK",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": -269,
+      "y": 103
+    },
+    "aK": {
+      "opcode": "looks_hide",
+      "next": "aL",
+      "parent": "cN",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "aL": {
+      "opcode": "control_forever",
+      "next": null,
+      "parent": "aK",
+      "inputs": {
+        "SUBSTACK": [
+          2,
+          "j"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "j": {
+      "opcode": "control_if",
+      "next": "k",
+      "parent": "aL",
+      "inputs": {
+        "CONDITION": [
+          2,
+          "aM"
+        ],
+        "SUBSTACK": [
+          2,
+          "cO"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "aM": {
+      "opcode": "sensing_touchingobject",
+      "next": null,
+      "parent": "j",
+      "inputs": {
+        "TOUCHINGOBJECTMENU": [
+          1,
+          "cP"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cP": {
+      "opcode": "sensing_touchingobjectmenu",
+      "next": null,
+      "parent": "aM",
+      "inputs": {},
+      "fields": {
+        "TOUCHINGOBJECTMENU": [
+          "_edge_",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "cO": {
+      "opcode": "looks_hide",
+      "next": null,
+      "parent": "j",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cQ": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "l",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "shoot",
+          "broadcastMsgId-shoot"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 377,
+      "y": 24
+    },
+    "l": {
+      "opcode": "control_if",
+      "next": "aN",
+      "parent": "cQ",
+      "inputs": {
+        "CONDITION": [
+          2,
+          "aO"
+        ],
+        "SUBSTACK": [
+          2,
+          "J"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "aO": {
+      "opcode": "sensing_touchingobject",
+      "next": null,
+      "parent": "l",
+      "inputs": {
+        "TOUCHINGOBJECTMENU": [
+          1,
+          "cR"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cR": {
+      "opcode": "sensing_touchingobjectmenu",
+      "next": null,
+      "parent": "aO",
+      "inputs": {},
+      "fields": {
+        "TOUCHINGOBJECTMENU": [
+          "_edge_",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "J": {
+      "opcode": "motion_goto",
+      "next": "aP",
+      "parent": "l",
+      "inputs": {
+        "TO": [
+          1,
+          "cS"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cS": {
+      "opcode": "motion_goto_menu",
+      "next": null,
+      "parent": "J",
+      "inputs": {},
+      "fields": {
+        "TO": [
+          "Player",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "aP": {
+      "opcode": "motion_pointtowards",
+      "next": null,
+      "parent": "J",
+      "inputs": {
+        "TOWARDS": [
+          1,
+          "cT"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cT": {
+      "opcode": "motion_pointtowards_menu",
+      "next": null,
+      "parent": "aP",
+      "inputs": {},
+      "fields": {
+        "TOWARDS": [
+          "_mouse_",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "aN": {
+      "opcode": "looks_show",
+      "next": "K",
+      "parent": "l",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "K": {
+      "opcode": "control_repeat",
+      "next": "cU",
+      "parent": "aN",
+      "inputs": {
+        "TIMES": [
+          1,
+          [
+            6,
+            "20"
+          ]
+        ],
+        "SUBSTACK": [
+          2,
+          "cV"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cV": {
+      "opcode": "motion_movesteps",
+      "next": null,
+      "parent": "K",
+      "inputs": {
+        "STEPS": [
+          1,
+          [
+            4,
+            "20"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cU": {
+      "opcode": "looks_hide",
+      "next": null,
+      "parent": "K",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "k": {
+      "opcode": "control_if_else",
+      "next": null,
+      "parent": "j",
+      "inputs": {
+        "CONDITION": [
+          2,
+          "aQ"
+        ],
+        "SUBSTACK": [
+          2,
+          "aR"
+        ],
+        "SUBSTACK2": [
+          2,
+          "L"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "aQ": {
+      "opcode": "tw_getButtonIsDown",
+      "next": null,
+      "parent": "k",
+      "inputs": {
+        "MOUSE_BUTTON": [
+          1,
+          "cW"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cW": {
+      "opcode": "tw_menu_mouseButton",
+      "next": null,
+      "parent": "aQ",
+      "inputs": {},
+      "fields": {
+        "mouseButton": [
+          "0",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "aR": {
+      "opcode": "looks_switchcostumeto",
+      "next": null,
+      "parent": "k",
+      "inputs": {
+        "COSTUME": [
+          1,
+          "cX"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cX": {
+      "opcode": "looks_costume",
+      "next": null,
+      "parent": "aR",
+      "inputs": {},
+      "fields": {
+        "COSTUME": [
+          "costume1",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "L": {
+      "opcode": "control_if",
+      "next": null,
+      "parent": "k",
+      "inputs": {
+        "CONDITION": [
+          2,
+          "aS"
+        ],
+        "SUBSTACK": [
+          2,
+          "aT"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "aS": {
+      "opcode": "tw_getButtonIsDown",
+      "next": null,
+      "parent": "L",
+      "inputs": {
+        "MOUSE_BUTTON": [
+          1,
+          "cY"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cY": {
+      "opcode": "tw_menu_mouseButton",
+      "next": null,
+      "parent": "aS",
+      "inputs": {},
+      "fields": {
+        "mouseButton": [
+          "2",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "aT": {
+      "opcode": "looks_switchcostumeto",
+      "next": null,
+      "parent": "L",
+      "inputs": {
+        "COSTUME": [
+          1,
+          "cZ"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cZ": {
+      "opcode": "looks_costume",
+      "next": null,
+      "parent": "aT",
+      "inputs": {},
+      "fields": {
+        "COSTUME": [
+          "costume2",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "c!": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "c#",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "game over",
+          "bi#YkRF!d8fb$4rxr$Z9"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": -665,
+      "y": 14
+    },
+    "c#": {
+      "opcode": "control_stop",
+      "next": null,
+      "parent": "c!",
+      "inputs": {},
+      "fields": {
+        "STOP_OPTION": [
+          "other scripts in sprite"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    }
+  },
+  "comments": {},
+  "groups": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "costume1",
+      "bitmapResolution": 2,
+      "dataFormat": "png",
+      "assetId": "6349f61ba7c8039906c0b5c0e9bf7631",
+      "md5ext": "6349f61ba7c8039906c0b5c0e9bf7631.png",
+      "rotationCenterX": 7,
+      "rotationCenterY": 6
+    },
+    {
+      "name": "costume2",
+      "bitmapResolution": 2,
+      "dataFormat": "png",
+      "assetId": "040c64d324bf022259e7293f53c8b377",
+      "md5ext": "040c64d324bf022259e7293f53c8b377.png",
+      "rotationCenterX": 7,
+      "rotationCenterY": 6
+    }
+  ],
+  "sounds": [
+    {
+      "name": "pop",
+      "assetId": "83a9787d4cb6f3b7632b4ddfebf74367",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 48000,
+      "sampleCount": 1124,
+      "md5ext": "83a9787d4cb6f3b7632b4ddfebf74367.wav"
+    }
+  ],
+  "assets": [],
+  "volume": 100,
+  "layerOrder": 9,
+  "visible": false,
+  "x": -480,
+  "y": -270,
+  "size": 100,
+  "direction": -92.40597051664531,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

@@ -1,0 +1,132 @@
+{
+  "isStage": false,
+  "name": "WASM_confirmation",
+  "variables": {},
+  "lists": {},
+  "tables": {},
+  "broadcasts": {},
+  "blocks": {
+    "cd": {
+      "opcode": "event_whenthisspriteclicked",
+      "next": "aq",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 398,
+      "y": 275
+    },
+    "ce": {
+      "opcode": "event_broadcast",
+      "next": null,
+      "parent": "aq",
+      "inputs": {
+        "BROADCAST_INPUT": [
+          1,
+          [
+            11,
+            "inicio",
+            "#L4KDZJFA@bfzFe9FPFL"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cf": {
+      "opcode": "looks_hide",
+      "next": null,
+      "parent": "cg",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "ch": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "ci",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "inicio_wasm",
+          "U~`5hJYCoY`5@3od((pi"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 1246,
+      "y": 273
+    },
+    "ci": {
+      "opcode": "looks_show",
+      "next": null,
+      "parent": "ch",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cg": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "cf",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "inicio",
+          "#L4KDZJFA@bfzFe9FPFL"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 450,
+      "y": 695
+    },
+    "aq": {
+      "opcode": "event_broadcast",
+      "next": "ce",
+      "parent": "cd",
+      "inputs": {
+        "BROADCAST_INPUT": [
+          1,
+          [
+            11,
+            "music",
+            "BQ._4d29rBsrD7c3C2.V"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    }
+  },
+  "comments": {},
+  "groups": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "disfraz1",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "8161ee58b5fd50134df5678bcbec706d",
+      "md5ext": "8161ee58b5fd50134df5678bcbec706d.svg",
+      "rotationCenterX": 1075.3048427137537,
+      "rotationCenterY": 602.4318418314255
+    }
+  ],
+  "sounds": [],
+  "assets": [],
+  "volume": 100,
+  "layerOrder": 7,
+  "visible": true,
+  "x": 36,
+  "y": 28,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

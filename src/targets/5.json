@@ -1,0 +1,392 @@
+{
+  "isStage": false,
+  "name": "game over",
+  "variables": {},
+  "lists": {},
+  "tables": {},
+  "broadcasts": {},
+  "blocks": {
+    "bP": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": ".",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "game over",
+          "bi#YkRF!d8fb$4rxr$Z9"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 32,
+      "y": -113
+    },
+    "/": {
+      "opcode": "looks_gotofrontback",
+      "next": ";",
+      "parent": ":",
+      "inputs": {},
+      "fields": {
+        "FRONT_BACK": [
+          "front",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    ";": {
+      "opcode": "sound_stopallsounds",
+      "next": "s",
+      "parent": "/",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "s": {
+      "opcode": "lmsVideo_loadVideoURL",
+      "next": "t",
+      "parent": ";",
+      "inputs": {
+        "URL": [
+          3,
+          "=",
+          [
+            10,
+            "https://extensions.turbowarp.org/dango.mp4"
+          ]
+        ],
+        "NAME": [
+          1,
+          [
+            10,
+            "game over"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "=": {
+      "opcode": "assets_file_as_type",
+      "next": null,
+      "parent": "s",
+      "inputs": {
+        "ASSET_MENU": [
+          1,
+          "bQ"
+        ]
+      },
+      "fields": {
+        "TYPE": [
+          "data: uri",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "bQ": {
+      "opcode": "assets_menu",
+      "next": null,
+      "parent": "=",
+      "inputs": {},
+      "fields": {
+        "ASSET_MENU": [
+          "Pasa Pasa quiere crackear a Adrity @ADRITY_355 #adrity35  #pasapasa #...",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "t": {
+      "opcode": "lmsVideo_showVideo",
+      "next": "?",
+      "parent": "s",
+      "inputs": {
+        "NAME": [
+          1,
+          [
+            10,
+            "game over"
+          ]
+        ],
+        "TARGET": [
+          1,
+          "bR"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bR": {
+      "opcode": "lmsVideo_menu_targets",
+      "next": null,
+      "parent": "t",
+      "inputs": {},
+      "fields": {
+        "targets": [
+          "_myself_",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "?": {
+      "opcode": "lmsVideo_startVideo",
+      "next": "@",
+      "parent": "t",
+      "inputs": {
+        "NAME": [
+          1,
+          [
+            10,
+            "game over"
+          ]
+        ],
+        "DURATION": [
+          1,
+          [
+            4,
+            "0"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "@": {
+      "opcode": "control_forever",
+      "next": null,
+      "parent": "?",
+      "inputs": {
+        "SUBSTACK": [
+          2,
+          "u"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "u": {
+      "opcode": "control_if_extendable",
+      "next": null,
+      "parent": "@",
+      "inputs": {
+        "BRANCHES_0_CONDITION": [
+          2,
+          "["
+        ],
+        "SUBSTACKBRANCHES_0_BRANCH": [
+          2,
+          "v"
+        ]
+      },
+      "fields": {
+        "BRANCHES": [
+          "1",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "[": {
+      "opcode": "operator_gt_extendable",
+      "next": null,
+      "parent": "u",
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          3,
+          "bS",
+          [
+            10,
+            ""
+          ]
+        ],
+        "OPERANDS_1_OPERAND": [
+          1,
+          [
+            10,
+            "4.250317"
+          ]
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "bS": {
+      "opcode": "lmsVideo_getAttribute",
+      "next": null,
+      "parent": "[",
+      "inputs": {
+        "NAME": [
+          1,
+          [
+            10,
+            "game over"
+          ]
+        ]
+      },
+      "fields": {
+        "ATTRIBUTE": [
+          "current time",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "v": {
+      "opcode": "lmsVideo_stopShowingVideo",
+      "next": "bT",
+      "parent": "u",
+      "inputs": {
+        "TARGET": [
+          1,
+          "bU"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bU": {
+      "opcode": "lmsVideo_menu_targets",
+      "next": null,
+      "parent": "v",
+      "inputs": {},
+      "fields": {
+        "targets": [
+          "_myself_",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "bT": {
+      "opcode": "control_stop",
+      "next": null,
+      "parent": "v",
+      "inputs": {},
+      "fields": {
+        "STOP_OPTION": [
+          "all",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false,
+      "mutation": {
+        "tagName": "mutation",
+        "hasnext": "false",
+        "children": []
+      }
+    },
+    "bV": {
+      "opcode": "event_whenflagclicked",
+      "next": "bW",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 442,
+      "y": 464
+    },
+    "bW": {
+      "opcode": "stretch_setStretchX",
+      "next": null,
+      "parent": "bV",
+      "inputs": {
+        "X": [
+          1,
+          [
+            4,
+            "270"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    ".": {
+      "opcode": "data_hidevariable",
+      "next": ":",
+      "parent": "bP",
+      "inputs": {},
+      "fields": {
+        "VARIABLE": [
+          "Health",
+          "JFU3YILH]xh@d|kiyVU/-Health-"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    ":": {
+      "opcode": "data_hidevariable",
+      "next": "/",
+      "parent": ".",
+      "inputs": {},
+      "fields": {
+        "VARIABLE": [
+          "puntos",
+          "~Jfq+oPsLkSPrH6!Z{`b"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    }
+  },
+  "comments": {},
+  "groups": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "disfraz1",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "78f1c8994065bafc771e04e2af4f7453",
+      "md5ext": "78f1c8994065bafc771e04e2af4f7453.svg",
+      "rotationCenterX": 0,
+      "rotationCenterY": 0
+    }
+  ],
+  "sounds": [],
+  "assets": [
+    {
+      "name": "Pasa Pasa quiere crackear a Adrity @ADRITY_355 #adrity35  #pasapasa #...",
+      "lastModified": 1791744067916,
+      "dataFormat": "mp4",
+      "assetId": "39543e3829c55b1e63cf6ace356dd156",
+      "md5ext": "39543e3829c55b1e63cf6ace356dd156.mp4",
+      "contentType": "video/mp4"
+    }
+  ],
+  "volume": 100,
+  "layerOrder": 11,
+  "visible": true,
+  "x": 0,
+  "y": 0,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

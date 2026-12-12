@@ -1,0 +1,186 @@
+{
+  "isStage": false,
+  "name": "Objeto2",
+  "variables": {},
+  "lists": {},
+  "tables": {},
+  "broadcasts": {},
+  "blocks": {
+    "b|": {
+      "opcode": "event_whenflagclicked",
+      "next": "b}",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 298,
+      "y": 125
+    },
+    "b}": {
+      "opcode": "looks_seteffectto",
+      "next": null,
+      "parent": "b|",
+      "inputs": {
+        "VALUE": [
+          1,
+          [
+            4,
+            "100"
+          ]
+        ]
+      },
+      "fields": {
+        "EFFECT": [
+          "GHOST",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "b~": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "ao",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "transicion",
+          "@dpW?]~f.edIwtWI9)Iu"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 297,
+      "y": 333
+    },
+    "ao": {
+      "opcode": "control_repeat",
+      "next": null,
+      "parent": "b~",
+      "inputs": {
+        "TIMES": [
+          1,
+          [
+            6,
+            "50"
+          ]
+        ],
+        "SUBSTACK": [
+          2,
+          "ca"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "ca": {
+      "opcode": "looks_changeeffectby",
+      "next": null,
+      "parent": "ao",
+      "inputs": {
+        "CHANGE": [
+          1,
+          [
+            4,
+            "-10"
+          ]
+        ]
+      },
+      "fields": {
+        "EFFECT": [
+          "GHOST",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "ap": {
+      "opcode": "control_repeat",
+      "next": null,
+      "parent": "cb",
+      "inputs": {
+        "TIMES": [
+          1,
+          [
+            6,
+            "50"
+          ]
+        ],
+        "SUBSTACK": [
+          2,
+          "cc"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cc": {
+      "opcode": "looks_changeeffectby",
+      "next": null,
+      "parent": "ap",
+      "inputs": {
+        "CHANGE": [
+          1,
+          [
+            4,
+            "10"
+          ]
+        ]
+      },
+      "fields": {
+        "EFFECT": [
+          "GHOST",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "cb": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "ap",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "detransicion",
+          "C;j)[WS7!t%756|IoQR+"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 300,
+      "y": 605
+    }
+  },
+  "comments": {},
+  "groups": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "disfraz1",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "036a33d146789188472426dadb636762",
+      "md5ext": "036a33d146789188472426dadb636762.svg",
+      "rotationCenterX": 833,
+      "rotationCenterY": 411.89999389648426
+    }
+  ],
+  "sounds": [],
+  "assets": [],
+  "volume": 100,
+  "layerOrder": 6,
+  "visible": true,
+  "x": 36,
+  "y": 28,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "`jEk@4|i[#Fk?(8x)AV.-my variable",
+  "mode": "default",
+  "opcode": "data_variable",
+  "params": {
+    "VARIABLE": "_isELECTRON"
+  },
+  "spriteName": null,
+  "value": 0,
+  "width": 0,
+  "height": 0,
+  "x": 0,
+  "y": 0,
+  "visible": false,
+  "sliderMin": 0,
+  "sliderMax": 100,
+  "isDiscrete": true
+}

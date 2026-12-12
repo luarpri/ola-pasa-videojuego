@@ -1,0 +1,1104 @@
+{
+  "isStage": false,
+  "name": "pasa y ola",
+  "variables": {},
+  "lists": {},
+  "tables": {},
+  "broadcasts": {},
+  "blocks": {
+    "bX": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "]",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "inicio",
+          "#L4KDZJFA@bfzFe9FPFL"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 32,
+      "y": -64
+    },
+    "]": {
+      "opcode": "looks_hide",
+      "next": "bY",
+      "parent": "bX",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bY": {
+      "opcode": "control_delete_this_clone",
+      "next": null,
+      "parent": "]",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bZ": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "^",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "juego",
+          "SDZ;iM4v^HI6-O*t;sWx"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 37,
+      "y": 167
+    },
+    "^": {
+      "opcode": "looks_hide",
+      "next": "_",
+      "parent": "bZ",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "_": {
+      "opcode": "control_forever",
+      "next": null,
+      "parent": "^",
+      "inputs": {
+        "SUBSTACK": [
+          2,
+          "w"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "w": {
+      "opcode": "control_if_extendable",
+      "next": null,
+      "parent": "_",
+      "inputs": {
+        "BRANCHES_0_CONDITION": [
+          2,
+          "`"
+        ],
+        "SUBSTACKBRANCHES_0_BRANCH": [
+          2,
+          "{"
+        ]
+      },
+      "fields": {
+        "BRANCHES": [
+          "1",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "`": {
+      "opcode": "operator_equals_extendable",
+      "next": null,
+      "parent": "w",
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          3,
+          "b!",
+          [
+            10,
+            ""
+          ]
+        ],
+        "OPERANDS_1_OPERAND": [
+          1,
+          [
+            10,
+            "1"
+          ]
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "b!": {
+      "opcode": "operator_random",
+      "next": null,
+      "parent": "`",
+      "inputs": {
+        "FROM": [
+          1,
+          [
+            4,
+            "0"
+          ]
+        ],
+        "TO": [
+          1,
+          [
+            4,
+            "200"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "{": {
+      "opcode": "lmsclonesplus_createCloneOfMyselfWithVar",
+      "next": "|",
+      "parent": "w",
+      "inputs": {
+        "INPUTB": [
+          1,
+          [
+            10,
+            "1"
+          ]
+        ]
+      },
+      "fields": {
+        "INPUTA": [
+          "Q[eR?U+gCvrLP~o^?#vc",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "|": {
+      "opcode": "control_create_clone_of",
+      "next": null,
+      "parent": "{",
+      "inputs": {
+        "CLONE_OPTION": [
+          1,
+          "b#"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "b#": {
+      "opcode": "control_create_clone_of_menu",
+      "next": null,
+      "parent": "|",
+      "inputs": {},
+      "fields": {
+        "CLONE_OPTION": [
+          "_myself_",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "b%": {
+      "opcode": "control_start_as_clone",
+      "next": "c",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 708,
+      "y": 658
+    },
+    "c": {
+      "opcode": "looks_switchcostumeto",
+      "next": "x",
+      "parent": "b%",
+      "inputs": {
+        "COSTUME": [
+          3,
+          "b(",
+          "b)"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "b(": {
+      "opcode": "operator_random",
+      "next": null,
+      "parent": "c",
+      "inputs": {
+        "FROM": [
+          1,
+          [
+            4,
+            "1"
+          ]
+        ],
+        "TO": [
+          1,
+          [
+            4,
+            "2"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "b)": {
+      "opcode": "looks_costume",
+      "next": null,
+      "parent": "c",
+      "inputs": {},
+      "fields": {
+        "COSTUME": [
+          "2",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "x": {
+      "opcode": "motion_gotoxy",
+      "next": "}",
+      "parent": "c",
+      "inputs": {
+        "X": [
+          1,
+          [
+            4,
+            "-500"
+          ]
+        ],
+        "Y": [
+          3,
+          "b*",
+          [
+            4,
+            "0"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "b*": {
+      "opcode": "operator_random",
+      "next": null,
+      "parent": "x",
+      "inputs": {
+        "FROM": [
+          1,
+          [
+            4,
+            "-290"
+          ]
+        ],
+        "TO": [
+          1,
+          [
+            4,
+            "290"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "}": {
+      "opcode": "looks_show",
+      "next": "~",
+      "parent": "x",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "~": {
+      "opcode": "motion_setrotationstyle",
+      "next": "aa",
+      "parent": "}",
+      "inputs": {},
+      "fields": {
+        "STYLE": [
+          "left-right",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "aa": {
+      "opcode": "control_forever",
+      "next": null,
+      "parent": "~",
+      "inputs": {
+        "SUBSTACK": [
+          2,
+          "y"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "y": {
+      "opcode": "motion_pointtowards",
+      "next": "ab",
+      "parent": "aa",
+      "inputs": {
+        "TOWARDS": [
+          1,
+          "b+"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "b+": {
+      "opcode": "motion_pointtowards_menu",
+      "next": null,
+      "parent": "y",
+      "inputs": {},
+      "fields": {
+        "TOWARDS": [
+          "Player",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "ab": {
+      "opcode": "motion_movesteps",
+      "next": "d",
+      "parent": "y",
+      "inputs": {
+        "STEPS": [
+          1,
+          [
+            4,
+            "5"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "d": {
+      "opcode": "control_if_extendable",
+      "next": "e",
+      "parent": "ab",
+      "inputs": {
+        "BRANCHES_0_CONDITION": [
+          2,
+          "z"
+        ],
+        "SUBSTACKBRANCHES_0_BRANCH": [
+          2,
+          "ac"
+        ]
+      },
+      "fields": {
+        "BRANCHES": [
+          "1",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "z": {
+      "opcode": "operator_and_extendable",
+      "next": null,
+      "parent": "d",
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          2,
+          "ad"
+        ],
+        "OPERANDS_1_OPERAND": [
+          2,
+          "A"
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "ad": {
+      "opcode": "operator_equals_extendable",
+      "next": null,
+      "parent": "z",
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          3,
+          "b,",
+          [
+            10,
+            ""
+          ]
+        ],
+        "OPERANDS_1_OPERAND": [
+          1,
+          [
+            10,
+            "1"
+          ]
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "b,": {
+      "opcode": "looks_costumenumbername",
+      "next": null,
+      "parent": "ad",
+      "inputs": {},
+      "fields": {
+        "NUMBER_NAME": [
+          "number",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "A": {
+      "opcode": "operator_and_extendable",
+      "next": null,
+      "parent": "z",
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          2,
+          "ae"
+        ],
+        "OPERANDS_1_OPERAND": [
+          2,
+          "af"
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "ae": {
+      "opcode": "sensing_touchingobject",
+      "next": null,
+      "parent": "A",
+      "inputs": {
+        "TOUCHINGOBJECTMENU": [
+          1,
+          "b-"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "b-": {
+      "opcode": "sensing_touchingobjectmenu",
+      "next": null,
+      "parent": "ae",
+      "inputs": {},
+      "fields": {
+        "TOUCHINGOBJECTMENU": [
+          "Normal Fire",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "af": {
+      "opcode": "operator_equals_extendable",
+      "next": null,
+      "parent": "A",
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          3,
+          "ag",
+          [
+            10,
+            ""
+          ]
+        ],
+        "OPERANDS_1_OPERAND": [
+          1,
+          [
+            10,
+            "costume2"
+          ]
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "ag": {
+      "opcode": "sensing_of",
+      "next": null,
+      "parent": "af",
+      "inputs": {
+        "OBJECT": [
+          1,
+          "b."
+        ]
+      },
+      "fields": {
+        "PROPERTY": [
+          "costume name",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "b.": {
+      "opcode": "sensing_of_object_menu",
+      "next": null,
+      "parent": "ag",
+      "inputs": {},
+      "fields": {
+        "OBJECT": [
+          "Normal Fire",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "ac": {
+      "opcode": "data_changevariableby",
+      "next": "b/",
+      "parent": "d",
+      "inputs": {
+        "VALUE": [
+          1,
+          [
+            4,
+            "1"
+          ]
+        ]
+      },
+      "fields": {
+        "VARIABLE": [
+          "puntos",
+          "~Jfq+oPsLkSPrH6!Z{`b"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "e": {
+      "opcode": "control_if_extendable",
+      "next": "B",
+      "parent": "d",
+      "inputs": {
+        "BRANCHES_0_CONDITION": [
+          2,
+          "C"
+        ],
+        "SUBSTACKBRANCHES_0_BRANCH": [
+          2,
+          "ah"
+        ]
+      },
+      "fields": {
+        "BRANCHES": [
+          "1",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "C": {
+      "opcode": "operator_and_extendable",
+      "next": null,
+      "parent": "e",
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          2,
+          "ai"
+        ],
+        "OPERANDS_1_OPERAND": [
+          2,
+          "D"
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "ai": {
+      "opcode": "operator_equals_extendable",
+      "next": null,
+      "parent": "C",
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          3,
+          "b:",
+          [
+            10,
+            ""
+          ]
+        ],
+        "OPERANDS_1_OPERAND": [
+          1,
+          [
+            10,
+            "2"
+          ]
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "b:": {
+      "opcode": "looks_costumenumbername",
+      "next": null,
+      "parent": "ai",
+      "inputs": {},
+      "fields": {
+        "NUMBER_NAME": [
+          "number",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "D": {
+      "opcode": "operator_and_extendable",
+      "next": null,
+      "parent": "C",
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          2,
+          "aj"
+        ],
+        "OPERANDS_1_OPERAND": [
+          2,
+          "ak"
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "aj": {
+      "opcode": "sensing_touchingobject",
+      "next": null,
+      "parent": "D",
+      "inputs": {
+        "TOUCHINGOBJECTMENU": [
+          1,
+          "b;"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "b;": {
+      "opcode": "sensing_touchingobjectmenu",
+      "next": null,
+      "parent": "aj",
+      "inputs": {},
+      "fields": {
+        "TOUCHINGOBJECTMENU": [
+          "Normal Fire",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "ak": {
+      "opcode": "operator_equals_extendable",
+      "next": null,
+      "parent": "D",
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          3,
+          "al",
+          [
+            10,
+            ""
+          ]
+        ],
+        "OPERANDS_1_OPERAND": [
+          1,
+          [
+            10,
+            "costume1"
+          ]
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "al": {
+      "opcode": "sensing_of",
+      "next": null,
+      "parent": "ak",
+      "inputs": {
+        "OBJECT": [
+          1,
+          "b="
+        ]
+      },
+      "fields": {
+        "PROPERTY": [
+          "costume name",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "b=": {
+      "opcode": "sensing_of_object_menu",
+      "next": null,
+      "parent": "al",
+      "inputs": {},
+      "fields": {
+        "OBJECT": [
+          "Normal Fire",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "ah": {
+      "opcode": "data_changevariableby",
+      "next": "b?",
+      "parent": "e",
+      "inputs": {
+        "VALUE": [
+          1,
+          [
+            4,
+            "1"
+          ]
+        ]
+      },
+      "fields": {
+        "VARIABLE": [
+          "puntos",
+          "~Jfq+oPsLkSPrH6!Z{`b"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "B": {
+      "opcode": "control_if_extendable",
+      "next": null,
+      "parent": "e",
+      "inputs": {
+        "BRANCHES_0_CONDITION": [
+          2,
+          "am"
+        ],
+        "SUBSTACKBRANCHES_0_BRANCH": [
+          2,
+          "E"
+        ]
+      },
+      "fields": {
+        "BRANCHES": [
+          "1",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "am": {
+      "opcode": "sensing_touchingobject",
+      "next": null,
+      "parent": "B",
+      "inputs": {
+        "TOUCHINGOBJECTMENU": [
+          1,
+          "b@"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "b@": {
+      "opcode": "sensing_touchingobjectmenu",
+      "next": null,
+      "parent": "am",
+      "inputs": {},
+      "fields": {
+        "TOUCHINGOBJECTMENU": [
+          "Player",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "E": {
+      "opcode": "sound_play",
+      "next": "an",
+      "parent": "B",
+      "inputs": {
+        "SOUND_MENU": [
+          1,
+          "b["
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "b[": {
+      "opcode": "sound_sounds_menu",
+      "next": null,
+      "parent": "E",
+      "inputs": {},
+      "fields": {
+        "SOUND_MENU": [
+          "undertale-damage-taken",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "an": {
+      "opcode": "data_changevariableby",
+      "next": "b]",
+      "parent": "E",
+      "inputs": {
+        "VALUE": [
+          1,
+          [
+            4,
+            "-10"
+          ]
+        ]
+      },
+      "fields": {
+        "VARIABLE": [
+          "Health",
+          "JFU3YILH]xh@d|kiyVU/-Health-"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "b^": {
+      "opcode": "operator_equals_extendable",
+      "next": null,
+      "parent": null,
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          3,
+          "b_",
+          [
+            10,
+            ""
+          ]
+        ],
+        "OPERANDS_1_OPERAND": [
+          1,
+          [
+            10,
+            "1"
+          ]
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 0,
+      "y": 924
+    },
+    "b_": {
+      "opcode": "looks_costumenumbername",
+      "next": null,
+      "parent": "b^",
+      "inputs": {},
+      "fields": {
+        "NUMBER_NAME": [
+          "number",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "b`": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "b{",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "game over",
+          "bi#YkRF!d8fb$4rxr$Z9"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": -213,
+      "y": -299
+    },
+    "b{": {
+      "opcode": "control_stop",
+      "next": null,
+      "parent": "b`",
+      "inputs": {},
+      "fields": {
+        "STOP_OPTION": [
+          "other scripts in sprite",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "b]": {
+      "opcode": "control_delete_this_clone",
+      "next": null,
+      "parent": "an",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "b?": {
+      "opcode": "control_delete_this_clone",
+      "next": null,
+      "parent": "ah",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "b/": {
+      "opcode": "control_delete_this_clone",
+      "next": null,
+      "parent": "ac",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    }
+  },
+  "comments": {},
+  "groups": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "1",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "b9c4d20a4009ba25eecb62d46645a8bd",
+      "md5ext": "b9c4d20a4009ba25eecb62d46645a8bd.svg",
+      "rotationCenterX": 41.008166857142896,
+      "rotationCenterY": 41.02200609523811
+    },
+    {
+      "name": "2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "dee670d42ad3b4c0f7485af42491c8bd",
+      "md5ext": "dee670d42ad3b4c0f7485af42491c8bd.svg",
+      "rotationCenterX": 29.869873356378662,
+      "rotationCenterY": 29.9809137777778
+    }
+  ],
+  "sounds": [
+    {
+      "name": "undertale-damage-taken",
+      "assetId": "c2c6107f9b1f3efe551ee9219db4b832",
+      "dataFormat": "mp3",
+      "rate": 48000,
+      "sampleCount": 23337,
+      "md5ext": "c2c6107f9b1f3efe551ee9219db4b832.mp3"
+    }
+  ],
+  "assets": [],
+  "volume": 100,
+  "layerOrder": 5,
+  "visible": false,
+  "x": 0,
+  "y": 0,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

@@ -1,0 +1,699 @@
+{
+  "isStage": true,
+  "name": "Stage",
+  "variables": {
+    "`jEk@4|i[#Fk?(8x)AV.-my variable": [
+      "_isELECTRON",
+      false
+    ],
+    "JFU3YILH]xh@d|kiyVU/-Health-": [
+      "Health",
+      100
+    ],
+    "~Jfq+oPsLkSPrH6!Z{`b": [
+      "puntos",
+      0
+    ]
+  },
+  "lists": {},
+  "tables": {},
+  "broadcasts": {
+    "0GsoG$0jyIUA.=%G~nwI": "como jugar",
+    "#L4KDZJFA@bfzFe9FPFL": "inicio",
+    "SDZ;iM4v^HI6-O*t;sWx": "juego",
+    "bi#YkRF!d8fb$4rxr$Z9": "game over",
+    "@dpW?]~f.edIwtWI9)Iu": "transicion",
+    "C;j)[WS7!t%756|IoQR+": "detransicion",
+    "U~`5hJYCoY`5@3od((pi": "inicio_wasm",
+    "BQ._4d29rBsrD7c3C2.V": "music",
+    "broadcastMsgId-shoot": "shoot",
+    "YoWOK!%SzyjIRSUX{9il": "lcdf"
+  },
+  "blocks": {
+    "a/": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "T",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "como jugar",
+          "0GsoG$0jyIUA.=%G~nwI"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 490,
+      "y": 180
+    },
+    "T": {
+      "opcode": "looks_switchbackdropto",
+      "next": null,
+      "parent": "a/",
+      "inputs": {
+        "BACKDROP": [
+          1,
+          "a:"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "a:": {
+      "opcode": "looks_backdrops",
+      "next": null,
+      "parent": "T",
+      "inputs": {},
+      "fields": {
+        "BACKDROP": [
+          "fondo2",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "a;": {
+      "opcode": "event_whenflagclicked",
+      "next": "U",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 140,
+      "y": 493
+    },
+    "b": {
+      "opcode": "data_setvariableto",
+      "next": "a",
+      "parent": "V",
+      "inputs": {
+        "VALUE": [
+          3,
+          "a?",
+          [
+            10,
+            "0"
+          ]
+        ]
+      },
+      "fields": {
+        "VARIABLE": [
+          "_isELECTRON",
+          "`jEk@4|i[#Fk?(8x)AV.-my variable"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false,
+      "comment": "a="
+    },
+    "a?": {
+      "opcode": "MistiumEval_boolBlock",
+      "next": null,
+      "parent": "b",
+      "inputs": {
+        "CODE": [
+          1,
+          [
+            10,
+            "isElectron"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "a": {
+      "opcode": "control_if_else_extendable",
+      "next": "W",
+      "parent": "b",
+      "inputs": {
+        "BRANCHES_0_CONDITION": [
+          2,
+          "a@"
+        ],
+        "SUBSTACKBRANCHES_0_BRANCH": [
+          2,
+          "a["
+        ],
+        "SUBSTACKELSE_BRANCH": [
+          2,
+          "p"
+        ]
+      },
+      "fields": {
+        "BRANCHES": [
+          "1",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "a@": {
+      "opcode": "operator_equals_extendable",
+      "next": null,
+      "parent": "a",
+      "inputs": {
+        "OPERANDS_0_OPERAND": [
+          3,
+          [
+            12,
+            "_isELECTRON",
+            "`jEk@4|i[#Fk?(8x)AV.-my variable"
+          ],
+          [
+            10,
+            ""
+          ]
+        ],
+        "OPERANDS_1_OPERAND": [
+          1,
+          [
+            10,
+            "false"
+          ]
+        ]
+      },
+      "fields": {
+        "OPERANDS": [
+          "2",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "a[": {
+      "opcode": "event_broadcast",
+      "next": null,
+      "parent": "a",
+      "inputs": {
+        "BROADCAST_INPUT": [
+          1,
+          [
+            11,
+            "inicio_wasm",
+            "U~`5hJYCoY`5@3od((pi"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "p": {
+      "opcode": "sound_play",
+      "next": "a]",
+      "parent": "a",
+      "inputs": {
+        "SOUND_MENU": [
+          1,
+          "a^"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "a^": {
+      "opcode": "sound_sounds_menu",
+      "next": null,
+      "parent": "p",
+      "inputs": {},
+      "fields": {
+        "SOUND_MENU": [
+          "ola pasa intro",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "a]": {
+      "opcode": "event_broadcast",
+      "next": null,
+      "parent": "p",
+      "inputs": {
+        "BROADCAST_INPUT": [
+          1,
+          [
+            11,
+            "inicio",
+            "#L4KDZJFA@bfzFe9FPFL"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "W": {
+      "opcode": "looks_switchbackdropto",
+      "next": null,
+      "parent": "a",
+      "inputs": {
+        "BACKDROP": [
+          1,
+          "a_"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "a_": {
+      "opcode": "looks_backdrops",
+      "next": null,
+      "parent": "W",
+      "inputs": {},
+      "fields": {
+        "BACKDROP": [
+          "fondo1",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "a`": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "X",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "inicio",
+          "#L4KDZJFA@bfzFe9FPFL"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 1134,
+      "y": 438
+    },
+    "X": {
+      "opcode": "looks_switchbackdropto",
+      "next": null,
+      "parent": "a`",
+      "inputs": {
+        "BACKDROP": [
+          1,
+          "a{"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "a{": {
+      "opcode": "looks_backdrops",
+      "next": null,
+      "parent": "X",
+      "inputs": {},
+      "fields": {
+        "BACKDROP": [
+          "fondo1",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "a|": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "Y",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "juego",
+          "SDZ;iM4v^HI6-O*t;sWx"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 1032,
+      "y": 52
+    },
+    "Y": {
+      "opcode": "sound_stopallsounds",
+      "next": "q",
+      "parent": "a|",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "q": {
+      "opcode": "looks_switchbackdropto",
+      "next": "Z",
+      "parent": "Y",
+      "inputs": {
+        "BACKDROP": [
+          1,
+          "a}"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "a}": {
+      "opcode": "looks_backdrops",
+      "next": null,
+      "parent": "q",
+      "inputs": {},
+      "fields": {
+        "BACKDROP": [
+          "fondo1",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "a~": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "!",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "music",
+          "BQ._4d29rBsrD7c3C2.V"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 957,
+      "y": 893
+    },
+    "!": {
+      "opcode": "sound_play",
+      "next": null,
+      "parent": "a~",
+      "inputs": {
+        "SOUND_MENU": [
+          1,
+          "ba"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "ba": {
+      "opcode": "sound_sounds_menu",
+      "next": null,
+      "parent": "!",
+      "inputs": {},
+      "fields": {
+        "SOUND_MENU": [
+          "ola pasa intro",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "Z": {
+      "opcode": "control_forever",
+      "next": null,
+      "parent": "q",
+      "inputs": {
+        "SUBSTACK": [
+          2,
+          "#"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "#": {
+      "opcode": "sound_playuntildone",
+      "next": null,
+      "parent": "Z",
+      "inputs": {
+        "SOUND_MENU": [
+          1,
+          "bb"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bb": {
+      "opcode": "sound_sounds_menu",
+      "next": null,
+      "parent": "#",
+      "inputs": {},
+      "fields": {
+        "SOUND_MENU": [
+          "Cutie Mew Mew Magic",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "bc": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "%",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "juego",
+          "SDZ;iM4v^HI6-O*t;sWx"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": -299,
+      "y": 243
+    },
+    "(": {
+      "opcode": "data_hidevariable",
+      "next": "V",
+      "parent": ")",
+      "inputs": {},
+      "fields": {
+        "VARIABLE": [
+          "Health",
+          "JFU3YILH]xh@d|kiyVU/-Health-"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "V": {
+      "opcode": "data_hidevariable",
+      "next": "b",
+      "parent": "(",
+      "inputs": {},
+      "fields": {
+        "VARIABLE": [
+          "puntos",
+          "~Jfq+oPsLkSPrH6!Z{`b"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "%": {
+      "opcode": "data_showvariable",
+      "next": "bd",
+      "parent": "bc",
+      "inputs": {},
+      "fields": {
+        "VARIABLE": [
+          "Health",
+          "JFU3YILH]xh@d|kiyVU/-Health-"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "bd": {
+      "opcode": "data_showvariable",
+      "next": null,
+      "parent": "%",
+      "inputs": {},
+      "fields": {
+        "VARIABLE": [
+          "puntos",
+          "~Jfq+oPsLkSPrH6!Z{`b"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "be": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "bf",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "game over",
+          "bi#YkRF!d8fb$4rxr$Z9"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": -796,
+      "y": -46
+    },
+    "bf": {
+      "opcode": "control_stop",
+      "next": null,
+      "parent": "be",
+      "inputs": {},
+      "fields": {
+        "STOP_OPTION": [
+          "other scripts in sprite"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "U": {
+      "opcode": "data_setvariableto",
+      "next": ")",
+      "parent": "a;",
+      "inputs": {
+        "VALUE": [
+          1,
+          [
+            10,
+            "100"
+          ]
+        ]
+      },
+      "fields": {
+        "VARIABLE": [
+          "Health",
+          "JFU3YILH]xh@d|kiyVU/-Health-"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    ")": {
+      "opcode": "data_setvariableto",
+      "next": "(",
+      "parent": "U",
+      "inputs": {
+        "VALUE": [
+          1,
+          [
+            10,
+            "0"
+          ]
+        ]
+      },
+      "fields": {
+        "VARIABLE": [
+          "puntos",
+          "~Jfq+oPsLkSPrH6!Z{`b"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    }
+  },
+  "comments": {
+    "a=": {
+      "blockId": "b",
+      "x": 648,
+      "y": 740,
+      "width": 200,
+      "height": 200,
+      "minimized": false,
+      "colour": null,
+      "text": "electron: pc\nno electron: wasm"
+    },
+    "da": {
+      "blockId": null,
+      "x": 425,
+      "y": -100,
+      "width": 200,
+      "height": 200,
+      "minimized": false,
+      "colour": null,
+      "text": "Configuration for https://turbowarp.org/\nYou can move, resize, and minimize this comment, but don't edit it by hand. This comment can be deleted to remove the stored settings.\n{\"width\":960,\"height\":540} // _twconfig_"
+    },
+    "db": {
+      "blockId": "dc",
+      "x": -741.6296296296296,
+      "y": 819.7037037037037,
+      "width": 200,
+      "height": 200,
+      "minimized": false,
+      "colour": "null",
+      "text": "electron: pc\nno electron: wasm"
+    },
+    "dd": {
+      "blockId": "de",
+      "x": -516.4444444444443,
+      "y": 790.6666666666666,
+      "width": 200,
+      "height": 200,
+      "minimized": false,
+      "colour": "null",
+      "text": "electron: pc\nno electron: wasm"
+    }
+  },
+  "groups": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "fondo1",
+      "dataFormat": "svg",
+      "assetId": "cd21514d0531fdffb22204e0ec5ed84a",
+      "md5ext": "cd21514d0531fdffb22204e0ec5ed84a.svg",
+      "rotationCenterX": 240,
+      "rotationCenterY": 180
+    },
+    {
+      "name": "fondo2",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "5769b735d81a08515e48931036d90b2c",
+      "md5ext": "5769b735d81a08515e48931036d90b2c.svg",
+      "rotationCenterX": 490.65250499999973,
+      "rotationCenterY": 278.06269500000025
+    }
+  ],
+  "sounds": [
+    {
+      "name": "ola pasa intro",
+      "assetId": "9c2dfa676895748e2d8d4ce94277bd16",
+      "dataFormat": "wav",
+      "rate": 48000,
+      "sampleCount": 313555,
+      "md5ext": "9c2dfa676895748e2d8d4ce94277bd16.wav"
+    },
+    {
+      "name": "Cutie Mew Mew Magic",
+      "assetId": "f70e8e1ac08bb7fdf5e71d113fb204da",
+      "dataFormat": "mp3",
+      "rate": 48000,
+      "sampleCount": 8864077,
+      "md5ext": "f70e8e1ac08bb7fdf5e71d113fb204da.mp3"
+    }
+  ],
+  "assets": [],
+  "volume": 100,
+  "layerOrder": 0,
+  "tempo": 60,
+  "videoTransparency": 50,
+  "videoState": "on",
+  "textToSpeechLanguage": null
+}

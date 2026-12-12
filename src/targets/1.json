@@ -1,0 +1,302 @@
+{
+  "isStage": false,
+  "name": "play",
+  "variables": {},
+  "lists": {},
+  "tables": {},
+  "broadcasts": {},
+  "blocks": {
+    "bg": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "bh",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "como jugar",
+          "0GsoG$0jyIUA.=%G~nwI"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 174,
+      "y": 124
+    },
+    "bh": {
+      "opcode": "looks_hide",
+      "next": null,
+      "parent": "bg",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bi": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "bj",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "inicio",
+          "#L4KDZJFA@bfzFe9FPFL"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 123,
+      "y": -113
+    },
+    "bj": {
+      "opcode": "looks_show",
+      "next": null,
+      "parent": "bi",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bk": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "bl",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "juego",
+          "SDZ;iM4v^HI6-O*t;sWx"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 868,
+      "y": 15
+    },
+    "bl": {
+      "opcode": "looks_hide",
+      "next": null,
+      "parent": "bk",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bm": {
+      "opcode": "event_whenthisspriteclicked",
+      "next": "*",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 856,
+      "y": 270
+    },
+    "*": {
+      "opcode": "sound_stopallsounds",
+      "next": "r",
+      "parent": "bm",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "r": {
+      "opcode": "sound_playuntildone",
+      "next": "+",
+      "parent": "*",
+      "inputs": {
+        "SOUND_MENU": [
+          1,
+          "bn"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bn": {
+      "opcode": "sound_sounds_menu",
+      "next": null,
+      "parent": "r",
+      "inputs": {},
+      "fields": {
+        "SOUND_MENU": [
+          "mario_coin_sound",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "+": {
+      "opcode": "event_broadcastandwait",
+      "next": ",",
+      "parent": "r",
+      "inputs": {
+        "BROADCAST_INPUT": [
+          1,
+          [
+            11,
+            "transicion",
+            "@dpW?]~f.edIwtWI9)Iu"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    ",": {
+      "opcode": "event_broadcast",
+      "next": "bo",
+      "parent": "+",
+      "inputs": {
+        "BROADCAST_INPUT": [
+          1,
+          [
+            11,
+            "juego",
+            "SDZ;iM4v^HI6-O*t;sWx"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bo": {
+      "opcode": "event_broadcast",
+      "next": null,
+      "parent": ",",
+      "inputs": {
+        "BROADCAST_INPUT": [
+          1,
+          [
+            11,
+            "detransicion",
+            "C;j)[WS7!t%756|IoQR+"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bp": {
+      "opcode": "event_whenthisspriteclicked",
+      "next": "-",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 390,
+      "y": 366
+    },
+    "-": {
+      "opcode": "control_forever",
+      "next": null,
+      "parent": "bp",
+      "inputs": {
+        "SUBSTACK": [
+          2,
+          "bq"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bq": {
+      "opcode": "looks_changeeffectby",
+      "next": null,
+      "parent": "-",
+      "inputs": {
+        "CHANGE": [
+          1,
+          [
+            4,
+            "25"
+          ]
+        ]
+      },
+      "fields": {
+        "EFFECT": [
+          "COLOR",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "br": {
+      "opcode": "event_whenflagclicked",
+      "next": "bs",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 354,
+      "y": -55
+    },
+    "bs": {
+      "opcode": "looks_seteffectto",
+      "next": null,
+      "parent": "br",
+      "inputs": {
+        "VALUE": [
+          1,
+          [
+            4,
+            "0"
+          ]
+        ]
+      },
+      "fields": {
+        "EFFECT": [
+          "COLOR",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    }
+  },
+  "comments": {},
+  "groups": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "disfraz1",
+      "bitmapResolution": 1,
+      "dataFormat": "svg",
+      "assetId": "b7324d032beb89e1880b2bb96271e260",
+      "md5ext": "b7324d032beb89e1880b2bb96271e260.svg",
+      "rotationCenterX": 110.413809221944,
+      "rotationCenterY": 41.39414060860713
+    }
+  ],
+  "sounds": [
+    {
+      "name": "mario_coin_sound",
+      "assetId": "bf25e4ba4d81344fe35221b1b99076c5",
+      "dataFormat": "mp3",
+      "format": "",
+      "rate": 48000,
+      "sampleCount": 54144,
+      "md5ext": "bf25e4ba4d81344fe35221b1b99076c5.mp3"
+    }
+  ],
+  "assets": [],
+  "volume": 100,
+  "layerOrder": 3,
+  "visible": false,
+  "x": -150,
+  "y": -178,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

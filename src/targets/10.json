@@ -1,0 +1,229 @@
+{
+  "isStage": false,
+  "name": "Scope",
+  "variables": {},
+  "lists": {},
+  "tables": {},
+  "broadcasts": {},
+  "blocks": {
+    "aE": {
+      "opcode": "looks_gotofrontback",
+      "next": "aG",
+      "parent": "aF",
+      "inputs": {},
+      "fields": {
+        "FRONT_BACK": [
+          "front"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "aG": {
+      "opcode": "control_forever",
+      "next": null,
+      "parent": "aE",
+      "inputs": {
+        "SUBSTACK": [
+          2,
+          "aH"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "aH": {
+      "opcode": "motion_goto",
+      "next": null,
+      "parent": "aG",
+      "inputs": {
+        "TO": [
+          1,
+          "cF"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cF": {
+      "opcode": "motion_goto_menu",
+      "next": null,
+      "parent": "aH",
+      "inputs": {},
+      "fields": {
+        "TO": [
+          "_mouse_"
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "cG": {
+      "opcode": "event_whenthisspriteclicked",
+      "next": "aI",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 243,
+      "y": 22
+    },
+    "aI": {
+      "opcode": "event_broadcast",
+      "next": "aJ",
+      "parent": "cG",
+      "inputs": {
+        "BROADCAST_INPUT": [
+          1,
+          [
+            11,
+            "shoot",
+            "broadcastMsgId-shoot"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "aJ": {
+      "opcode": "sound_play",
+      "next": null,
+      "parent": "aI",
+      "inputs": {
+        "SOUND_MENU": [
+          1,
+          "cH"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cH": {
+      "opcode": "sound_sounds_menu",
+      "next": null,
+      "parent": "aJ",
+      "inputs": {},
+      "fields": {
+        "SOUND_MENU": [
+          "Shoot"
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "cI": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "aF",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "juego",
+          "SDZ;iM4v^HI6-O*t;sWx"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 160,
+      "y": 363
+    },
+    "cJ": {
+      "opcode": "looks_hide",
+      "next": null,
+      "parent": "cK",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cK": {
+      "opcode": "event_whenflagclicked",
+      "next": "cJ",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": -448,
+      "y": 217
+    },
+    "aF": {
+      "opcode": "looks_show",
+      "next": "aE",
+      "parent": "cI",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cL": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "cM",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "game over",
+          "bi#YkRF!d8fb$4rxr$Z9"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": -716,
+      "y": -156
+    },
+    "cM": {
+      "opcode": "control_stop",
+      "next": null,
+      "parent": "cL",
+      "inputs": {},
+      "fields": {
+        "STOP_OPTION": [
+          "other scripts in sprite"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    }
+  },
+  "comments": {},
+  "groups": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "costume1",
+      "bitmapResolution": 2,
+      "dataFormat": "png",
+      "assetId": "d4d531e112e24157ade6df6da3d2954c",
+      "md5ext": "d4d531e112e24157ade6df6da3d2954c.png",
+      "rotationCenterX": 27,
+      "rotationCenterY": 26
+    }
+  ],
+  "sounds": [
+    {
+      "name": "Shoot",
+      "assetId": "46571f8ec0f2cc91666c80e312579082",
+      "dataFormat": "wav",
+      "format": "",
+      "rate": 48000,
+      "sampleCount": 2247,
+      "md5ext": "46571f8ec0f2cc91666c80e312579082.wav"
+    }
+  ],
+  "assets": [],
+  "volume": 100,
+  "layerOrder": 12,
+  "visible": false,
+  "x": -378,
+  "y": 270,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

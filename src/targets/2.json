@@ -1,0 +1,110 @@
+{
+  "isStage": false,
+  "name": "6a8ca307c6fa9",
+  "variables": {},
+  "lists": {},
+  "tables": {},
+  "broadcasts": {},
+  "blocks": {
+    "bt": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "bu",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "como jugar",
+          "0GsoG$0jyIUA.=%G~nwI"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": -87,
+      "y": -113
+    },
+    "bu": {
+      "opcode": "looks_hide",
+      "next": null,
+      "parent": "bt",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bv": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "bw",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "inicio",
+          "#L4KDZJFA@bfzFe9FPFL"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 155,
+      "y": 95
+    },
+    "bw": {
+      "opcode": "looks_show",
+      "next": null,
+      "parent": "bv",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "bx": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "by",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "juego",
+          "SDZ;iM4v^HI6-O*t;sWx"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 531,
+      "y": -25
+    },
+    "by": {
+      "opcode": "looks_hide",
+      "next": null,
+      "parent": "bx",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    }
+  },
+  "comments": {},
+  "groups": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "6a8ca307c6fa9",
+      "bitmapResolution": 2,
+      "dataFormat": "png",
+      "assetId": "610711f8ed621f9ae393284e407bad8b",
+      "md5ext": "610711f8ed621f9ae393284e407bad8b.png",
+      "rotationCenterX": 523,
+      "rotationCenterY": 278
+    }
+  ],
+  "sounds": [],
+  "assets": [],
+  "volume": 100,
+  "layerOrder": 1,
+  "visible": false,
+  "x": 0,
+  "y": 75,
+  "size": 75,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}

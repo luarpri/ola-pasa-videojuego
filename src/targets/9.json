@@ -1,0 +1,763 @@
+{
+  "isStage": false,
+  "name": "Player",
+  "variables": {
+    "JFU3YILH]xh@d|kiyVU/-Kills-": [
+      "Kills",
+      0
+    ]
+  },
+  "lists": {},
+  "tables": {},
+  "broadcasts": {},
+  "blocks": {
+    "ar": {
+      "opcode": "data_setvariableto",
+      "next": "at",
+      "parent": "as",
+      "inputs": {
+        "VALUE": [
+          1,
+          [
+            10,
+            "0"
+          ]
+        ]
+      },
+      "fields": {
+        "VARIABLE": [
+          "Kills",
+          "JFU3YILH]xh@d|kiyVU/-Kills-"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "at": {
+      "opcode": "data_setvariableto",
+      "next": "au",
+      "parent": "ar",
+      "inputs": {
+        "VALUE": [
+          1,
+          [
+            10,
+            "100"
+          ]
+        ]
+      },
+      "fields": {
+        "VARIABLE": [
+          "Health",
+          "JFU3YILH]xh@d|kiyVU/-Health-"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "cj": {
+      "opcode": "event_whenflagclicked",
+      "next": "av",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 15,
+      "y": 354
+    },
+    "au": {
+      "opcode": "control_forever",
+      "next": null,
+      "parent": "at",
+      "inputs": {
+        "SUBSTACK": [
+          2,
+          "f"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "f": {
+      "opcode": "control_if",
+      "next": "F",
+      "parent": "au",
+      "inputs": {
+        "CONDITION": [
+          2,
+          "ck"
+        ],
+        "SUBSTACK": [
+          2,
+          "G"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "ck": {
+      "opcode": "sensing_touchingcolor",
+      "next": null,
+      "parent": "f",
+      "inputs": {
+        "COLOR": [
+          1,
+          [
+            9,
+            "#00cc44"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "G": {
+      "opcode": "data_changevariableby",
+      "next": "cl",
+      "parent": "f",
+      "inputs": {
+        "VALUE": [
+          3,
+          "cm",
+          [
+            4,
+            "10"
+          ]
+        ]
+      },
+      "fields": {
+        "VARIABLE": [
+          "Health",
+          "JFU3YILH]xh@d|kiyVU/-Health-"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "cm": {
+      "opcode": "operator_random",
+      "next": null,
+      "parent": "G",
+      "inputs": {
+        "FROM": [
+          1,
+          [
+            4,
+            "-10"
+          ]
+        ],
+        "TO": [
+          1,
+          [
+            4,
+            "-20"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cl": {
+      "opcode": "control_wait",
+      "next": null,
+      "parent": "G",
+      "inputs": {
+        "DURATION": [
+          1,
+          [
+            5,
+            "0.5"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "F": {
+      "opcode": "control_if",
+      "next": null,
+      "parent": "f",
+      "inputs": {
+        "CONDITION": [
+          2,
+          "cn"
+        ],
+        "SUBSTACK": [
+          2,
+          "aw"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cn": {
+      "opcode": "operator_lt",
+      "next": null,
+      "parent": "F",
+      "inputs": {
+        "OPERAND1": [
+          3,
+          [
+            12,
+            "Health",
+            "JFU3YILH]xh@d|kiyVU/-Health-"
+          ],
+          [
+            10,
+            ""
+          ]
+        ],
+        "OPERAND2": [
+          1,
+          [
+            10,
+            "0"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "aw": {
+      "opcode": "event_broadcast",
+      "next": "co",
+      "parent": "F",
+      "inputs": {
+        "BROADCAST_INPUT": [
+          1,
+          [
+            11,
+            "game over",
+            "bi#YkRF!d8fb$4rxr$Z9"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "co": {
+      "opcode": "control_wait",
+      "next": null,
+      "parent": "aw",
+      "inputs": {
+        "DURATION": [
+          1,
+          [
+            5,
+            "2"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cp": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "ax",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "juego",
+          "SDZ;iM4v^HI6-O*t;sWx"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": -490,
+      "y": 316
+    },
+    "ay": {
+      "opcode": "control_forever",
+      "next": null,
+      "parent": "ax",
+      "inputs": {
+        "SUBSTACK": [
+          2,
+          "H"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "H": {
+      "opcode": "motion_pointtowards",
+      "next": "g",
+      "parent": "ay",
+      "inputs": {
+        "TOWARDS": [
+          1,
+          "cq"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cq": {
+      "opcode": "motion_pointtowards_menu",
+      "next": null,
+      "parent": "H",
+      "inputs": {},
+      "fields": {
+        "TOWARDS": [
+          "_mouse_",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "g": {
+      "opcode": "control_if",
+      "next": "h",
+      "parent": "H",
+      "inputs": {
+        "CONDITION": [
+          2,
+          "az"
+        ],
+        "SUBSTACK": [
+          2,
+          "cr"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "az": {
+      "opcode": "sensing_keypressed",
+      "next": null,
+      "parent": "g",
+      "inputs": {
+        "KEY_OPTION": [
+          1,
+          "cs"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cs": {
+      "opcode": "sensing_keyoptions",
+      "next": null,
+      "parent": "az",
+      "inputs": {},
+      "fields": {
+        "KEY_OPTION": [
+          "up arrow",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "cr": {
+      "opcode": "motion_changeyby",
+      "next": null,
+      "parent": "g",
+      "inputs": {
+        "DY": [
+          1,
+          [
+            4,
+            "5"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "h": {
+      "opcode": "control_if",
+      "next": "i",
+      "parent": "g",
+      "inputs": {
+        "CONDITION": [
+          2,
+          "aA"
+        ],
+        "SUBSTACK": [
+          2,
+          "ct"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "aB": {
+      "opcode": "sensing_keypressed",
+      "next": null,
+      "parent": "i",
+      "inputs": {
+        "KEY_OPTION": [
+          1,
+          "cu"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cu": {
+      "opcode": "sensing_keyoptions",
+      "next": null,
+      "parent": "aB",
+      "inputs": {},
+      "fields": {
+        "KEY_OPTION": [
+          "down arrow",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "ct": {
+      "opcode": "motion_changexby",
+      "next": null,
+      "parent": "h",
+      "inputs": {
+        "DX": [
+          1,
+          [
+            4,
+            "-5"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "i": {
+      "opcode": "control_if",
+      "next": "I",
+      "parent": "h",
+      "inputs": {
+        "CONDITION": [
+          2,
+          "aB"
+        ],
+        "SUBSTACK": [
+          2,
+          "cv"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "aA": {
+      "opcode": "sensing_keypressed",
+      "next": null,
+      "parent": "h",
+      "inputs": {
+        "KEY_OPTION": [
+          1,
+          "cw"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cw": {
+      "opcode": "sensing_keyoptions",
+      "next": null,
+      "parent": "aA",
+      "inputs": {},
+      "fields": {
+        "KEY_OPTION": [
+          "left arrow",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "cv": {
+      "opcode": "motion_changeyby",
+      "next": null,
+      "parent": "i",
+      "inputs": {
+        "DY": [
+          1,
+          [
+            4,
+            "-5"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "I": {
+      "opcode": "control_if",
+      "next": null,
+      "parent": "i",
+      "inputs": {
+        "CONDITION": [
+          2,
+          "aC"
+        ],
+        "SUBSTACK": [
+          2,
+          "cx"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "aC": {
+      "opcode": "sensing_keypressed",
+      "next": null,
+      "parent": "I",
+      "inputs": {
+        "KEY_OPTION": [
+          1,
+          "cy"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cy": {
+      "opcode": "sensing_keyoptions",
+      "next": null,
+      "parent": "aC",
+      "inputs": {},
+      "fields": {
+        "KEY_OPTION": [
+          "right arrow",
+          null
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    },
+    "cx": {
+      "opcode": "motion_changexby",
+      "next": null,
+      "parent": "I",
+      "inputs": {
+        "DX": [
+          1,
+          [
+            4,
+            "5"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cz": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "cA",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "inicio",
+          "#L4KDZJFA@bfzFe9FPFL"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 970,
+      "y": 289
+    },
+    "cA": {
+      "opcode": "looks_hide",
+      "next": null,
+      "parent": "cz",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "ax": {
+      "opcode": "looks_show",
+      "next": "ay",
+      "parent": "cp",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "as": {
+      "opcode": "looks_hide",
+      "next": "ar",
+      "parent": "av",
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "av": {
+      "opcode": "motion_setrotationstyle",
+      "next": "as",
+      "parent": "cj",
+      "inputs": {},
+      "fields": {
+        "STYLE": [
+          "left-right",
+          null
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "cB": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "cC",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "game over",
+          "bi#YkRF!d8fb$4rxr$Z9"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": -796,
+      "y": -46
+    },
+    "cC": {
+      "opcode": "control_stop",
+      "next": null,
+      "parent": "cB",
+      "inputs": {},
+      "fields": {
+        "STOP_OPTION": [
+          "other scripts in sprite"
+        ]
+      },
+      "shadow": false,
+      "topLevel": false
+    },
+    "df": {
+      "opcode": "data_setvariableto",
+      "next": null,
+      "parent": null,
+      "inputs": {
+        "VALUE": [
+          1,
+          [
+            10,
+            "51"
+          ]
+        ]
+      },
+      "fields": {
+        "VARIABLE": [
+          "puntos",
+          "~Jfq+oPsLkSPrH6!Z{`b"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": 695,
+      "y": 137
+    },
+    "cD": {
+      "opcode": "event_whenbroadcastreceived",
+      "next": "aD",
+      "parent": null,
+      "inputs": {},
+      "fields": {
+        "BROADCAST_OPTION": [
+          "lcdf",
+          "YoWOK!%SzyjIRSUX{9il"
+        ]
+      },
+      "shadow": false,
+      "topLevel": true,
+      "x": -397,
+      "y": 71
+    },
+    "aD": {
+      "opcode": "sound_play",
+      "next": null,
+      "parent": "cD",
+      "inputs": {
+        "SOUND_MENU": [
+          1,
+          "cE"
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    },
+    "cE": {
+      "opcode": "sound_sounds_menu",
+      "next": null,
+      "parent": "aD",
+      "inputs": {},
+      "fields": {
+        "SOUND_MENU": [
+          "Las calaveras del punkkkkkkkk \uff5c\uff5c #meme #humor #humour #fyp\u30b7 #curi"
+        ]
+      },
+      "shadow": true,
+      "topLevel": false
+    }
+  },
+  "comments": {},
+  "groups": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "83f8a149-b125-4603-a9eb-d0c0cbec94c9-profile_image-300x300",
+      "bitmapResolution": 2,
+      "dataFormat": "png",
+      "assetId": "d80402a7de66528926fb0c9f1d7092a9",
+      "md5ext": "d80402a7de66528926fb0c9f1d7092a9.png",
+      "rotationCenterX": 300,
+      "rotationCenterY": 300
+    }
+  ],
+  "sounds": [
+    {
+      "name": "Las calaveras del punkkkkkkkk \uff5c\uff5c #meme #humor #humour #fyp\u30b7 #curi",
+      "assetId": "ccf0e06e7d807e8c4b2573437f07ff3e",
+      "dataFormat": "mp3",
+      "format": "",
+      "rate": 48000,
+      "sampleCount": 117504,
+      "md5ext": "ccf0e06e7d807e8c4b2573437f07ff3e.mp3"
+    }
+  ],
+  "assets": [],
+  "volume": 100,
+  "layerOrder": 8,
+  "visible": false,
+  "x": 247,
+  "y": 167,
+  "size": 25,
+  "direction": -80.64177071056497,
+  "draggable": false,
+  "rotationStyle": "left-right"
+}

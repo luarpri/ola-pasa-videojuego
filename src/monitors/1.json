@@ -1,0 +1,18 @@
+{
+  "id": "~Jfq+oPsLkSPrH6!Z{`b",
+  "mode": "default",
+  "opcode": "data_variable",
+  "params": {
+    "VARIABLE": "puntos"
+  },
+  "spriteName": null,
+  "value": 0,
+  "width": 0,
+  "height": 0,
+  "x": -240,
+  "y": -62,
+  "visible": false,
+  "sliderMin": 0,
+  "sliderMax": 100,
+  "isDiscrete": true
+}
