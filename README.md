@@ -17,7 +17,7 @@ git clone --recursive https://github.com/luarpri/ola-pasa-videojuego.git
 y luego consigues el sb3:
 
 ```bash
-python3 blockvine/sb3break.py ola-ola-pasa-pasa-videojuego.sb3
+python3 blockvine/sb3rebuild.py <path>
 ```
 Luego abre el proyecto en [NitroBolt](https://nitrobolt.org/) (tiene que ser nitrobolt en especifico, al menos yo lo edite ahi)
 
